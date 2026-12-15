@@ -45,7 +45,7 @@
     "addressLocality": "La Marsa, Tunis",
     "addressCountry": "TN"
   },
-  "sameAs": ["https://sujets.subul.uk"]
+  "sameAs": ["https://sujets.subul.uk", "https://www.subul.uk"]
 }
 </script>
 <link rel="preload" href="fonts/geist-latin-gyByhwUx.woff2" as="font" type="font/woff2" crossorigin>
@@ -510,6 +510,17 @@
   .path .btn{ margin-top:auto; align-self:flex-start; }
   @media (max-width:560px){ .path{ padding:28px 22px; } }
 
+  /* SUBUL Duo: third, full-width card under the two paths */
+  .path-duo{ margin-top:72px; display:grid; grid-template-columns:1.1fr 1fr; grid-template-areas:"copy steps" "cta steps"; gap:0 64px; align-items:start; }
+  .duo-copy{ grid-area:copy; }
+  .path-duo .path-steps{ grid-area:steps; margin:0; }
+  .duo-cta{ grid-area:cta; margin-top:8px; }
+  .duo-text{ margin:-12px 0 32px; max-width:52ch; font-size:16px; color:var(--body); }
+  @media (max-width:860px){
+    .path-duo{ grid-template-columns:1fr; grid-template-areas:"copy" "steps" "cta"; }
+    .path-duo .path-steps{ margin:0 0 32px; }
+  }
+
   /* where the two paths meet */
   .paths-junction{ position:relative; padding-top:72px; text-align:center; }
   .paths-junction p{ max-width:560px; margin-left:auto; margin-right:auto; }
@@ -758,6 +769,19 @@
         <p class="junction-title">Les deux parcours se rejoignent.</p>
         <p class="junction-text">Les talents formés sur SUBUL Learn rencontrent, via SUBUL Jobs, les entreprises qui recrutent.</p>
       </div>
+      <article class="path path-learn path-duo" data-reveal>
+        <div class="duo-copy">
+          <p class="path-tag"><span>Je suis étudiant·e</span><span>SUBUL Duo · Tunisie &amp; Maroc</span></p>
+          <h3>Un ingénieur vérifié à tes côtés pour réussir tes études.</h3>
+          <p class="duo-text">Des ingénieurs en informatique vérifiés accompagnent les étudiants de Tunisie et du Maroc. Ton paiement reste protégé jusqu'à ce que l'accompagnement soit terminé.</p>
+        </div>
+        <ul class="path-steps">
+          <li><strong>DS et examens</strong><span>Révisions ciblées, exercices corrigés et points bloquants avant l'épreuve.</span></li>
+          <li><strong>Projets académiques</strong><span>Conseils, revue de code et suivi, de la conception à la soutenance.</span></li>
+          <li><strong>Formations courtes</strong><span>Une compétence précise, en quelques séances.</span></li>
+        </ul>
+        <div class="duo-cta"><a href="https://www.subul.uk" class="btn btn-primary" target="_blank" rel="noopener">Découvrir SUBUL Duo<svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </article>
     </div>
   </section>
 
@@ -992,6 +1016,7 @@
         <a href="#team">Équipe</a>
         <a href="#tech">Technologie</a>
         <a href="#xp">SUBUL XP</a>
+        <a href="https://www.subul.uk" target="_blank" rel="noopener">SUBUL Duo</a>
         <a href="#contact">Contact</a>
         <a href="en/index.html">English version</a>
       </nav>
