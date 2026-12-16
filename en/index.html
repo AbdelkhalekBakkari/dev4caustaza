@@ -510,12 +510,13 @@
   .path .btn{ margin-top:auto; align-self:flex-start; }
   @media (max-width:560px){ .path{ padding:28px 22px; } }
 
-  /* SUBUL Duo: third, full-width card under the two paths */
-  .path-duo{ margin-top:72px; display:grid; grid-template-columns:1.1fr 1fr; grid-template-areas:"copy steps" "cta steps"; gap:0 64px; align-items:start; }
+  /* SUBUL Duo: first product, full-width card above the two paths */
+  .path-duo{ margin:0 0 24px; display:grid; grid-template-columns:1.1fr 1fr; grid-template-areas:"copy steps" "cta steps"; gap:0 64px; align-items:start; }
   .duo-copy{ grid-area:copy; }
   .path-duo .path-steps{ grid-area:steps; margin:0; }
   .duo-cta{ grid-area:cta; margin-top:8px; }
   .duo-text{ margin:-12px 0 32px; max-width:52ch; font-size:16px; color:var(--body); }
+  .duo-note{ margin:20px 0 0; max-width:52ch; font-size:13px; line-height:1.5; color:var(--label); }
   @media (max-width:860px){
     .path-duo{ grid-template-columns:1fr; grid-template-areas:"copy" "steps" "cta"; }
     .path-duo .path-steps{ margin:0 0 32px; }
@@ -739,10 +740,23 @@
   <section class="paths" id="subul">
     <div class="container">
       <div class="paths-head" data-reveal>
-        <span class="eyebrow">One platform, two paths</span>
+        <span class="eyebrow">One platform, three paths</span>
         <h2>Dev4Caustaza builds SUBUL. Choose your path.</h2>
-        <p>SUBUL Learn trains tech talent hands-on, on real labs. SUBUL Jobs connects companies with that talent, based on skills validated in lab.</p>
+        <p>SUBUL Duo, our first product, connects computer science students with verified engineers and master's graduates. SUBUL Learn trains tech talent hands-on, on real labs. SUBUL Jobs connects companies with that talent, based on skills validated in lab.</p>
       </div>
+      <article class="path path-learn path-duo" data-reveal>
+        <div class="duo-copy">
+          <p class="path-tag"><span>I'm a computer science student</span><span>SUBUL Duo · Tunisia &amp; Morocco</span></p>
+          <h3>Verified engineers and master's graduates by your side.</h3>
+          <p class="duo-text">SUBUL Duo connects computer science students in Tunisia and Morocco with verified engineers and master's graduates in computer science. Your payment stays protected until the support is complete.</p>
+        </div>
+        <ul class="path-steps">
+          <li><strong>Prepare for a test or exam</strong><span>Targeted revision, worked exercises and sticking points before the exam.</span></li>
+          <li><strong>Move an academic project forward</strong><span>Advice, code review and follow-up, from design to final presentation.</span></li>
+          <li><strong>Learn a technology</strong><span>A language, a framework or a tool, in a few sessions.</span></li>
+        </ul>
+        <div class="duo-cta"><a href="https://www.subul.uk" class="btn btn-primary" target="_blank" rel="noopener">Discover SUBUL Duo<svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><p class="duo-note">SUBUL's first product, published by DEV4CAUSTAZA SUARL in partnership with SMARTOVATE LTD.</p></div>
+      </article>
       <div class="paths-grid">
         <article class="path path-hire" data-reveal>
           <p class="path-tag"><span>I'm hiring</span><span>SUBUL Jobs</span></p>
@@ -769,19 +783,6 @@
         <p class="junction-title">The two paths meet.</p>
         <p class="junction-text">Talent trained on SUBUL Learn meets the companies that are hiring, through SUBUL Jobs.</p>
       </div>
-      <article class="path path-learn path-duo" data-reveal>
-        <div class="duo-copy">
-          <p class="path-tag"><span>I'm a student</span><span>SUBUL Duo · Tunisia &amp; Morocco</span></p>
-          <h3>A verified engineer by your side to succeed in your studies.</h3>
-          <p class="duo-text">Verified software engineers support students in Tunisia and Morocco. Your payment stays protected until the support is complete.</p>
-        </div>
-        <ul class="path-steps">
-          <li><strong>Tests and exams</strong><span>Targeted revision, worked exercises and sticking points before the exam.</span></li>
-          <li><strong>Academic projects</strong><span>Advice, code review and follow-up, from design to final presentation.</span></li>
-          <li><strong>Short courses</strong><span>One specific skill, in a few sessions.</span></li>
-        </ul>
-        <div class="duo-cta"><a href="https://www.subul.uk" class="btn btn-primary" target="_blank" rel="noopener">Discover SUBUL Duo<svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-      </article>
     </div>
   </section>
 

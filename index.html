@@ -510,12 +510,13 @@
   .path .btn{ margin-top:auto; align-self:flex-start; }
   @media (max-width:560px){ .path{ padding:28px 22px; } }
 
-  /* SUBUL Duo: third, full-width card under the two paths */
-  .path-duo{ margin-top:72px; display:grid; grid-template-columns:1.1fr 1fr; grid-template-areas:"copy steps" "cta steps"; gap:0 64px; align-items:start; }
+  /* SUBUL Duo: first product, full-width card above the two paths */
+  .path-duo{ margin:0 0 24px; display:grid; grid-template-columns:1.1fr 1fr; grid-template-areas:"copy steps" "cta steps"; gap:0 64px; align-items:start; }
   .duo-copy{ grid-area:copy; }
   .path-duo .path-steps{ grid-area:steps; margin:0; }
   .duo-cta{ grid-area:cta; margin-top:8px; }
   .duo-text{ margin:-12px 0 32px; max-width:52ch; font-size:16px; color:var(--body); }
+  .duo-note{ margin:20px 0 0; max-width:52ch; font-size:13px; line-height:1.5; color:var(--label); }
   @media (max-width:860px){
     .path-duo{ grid-template-columns:1fr; grid-template-areas:"copy" "steps" "cta"; }
     .path-duo .path-steps{ margin:0 0 32px; }
@@ -739,10 +740,23 @@
   <section class="paths" id="subul">
     <div class="container">
       <div class="paths-head" data-reveal>
-        <span class="eyebrow">Une plateforme, deux parcours</span>
+        <span class="eyebrow">Une plateforme, trois parcours</span>
         <h2>Dev4Caustaza construit SUBUL. Choisissez votre parcours.</h2>
-        <p>SUBUL Learn forme les talents tech par la pratique, sur de vrais labs. SUBUL Jobs met les entreprises en relation avec ces talents, sur la base de compétences validées en lab.</p>
+        <p>SUBUL Duo, notre premier produit, met en relation des étudiants en informatique avec des ingénieurs et des diplômés de master vérifiés. SUBUL Learn forme les talents tech par la pratique, sur de vrais labs. SUBUL Jobs met les entreprises en relation avec ces talents, sur la base de compétences validées en lab.</p>
       </div>
+      <article class="path path-learn path-duo" data-reveal>
+        <div class="duo-copy">
+          <p class="path-tag"><span>Je suis étudiant·e en informatique</span><span>SUBUL Duo · Tunisie &amp; Maroc</span></p>
+          <h3>Des ingénieurs et des diplômés de master vérifiés à tes côtés.</h3>
+          <p class="duo-text">SUBUL Duo met en relation les étudiants en informatique de Tunisie et du Maroc avec des ingénieurs et des diplômés de master en informatique, vérifiés. Ton paiement reste protégé jusqu'à ce que l'accompagnement soit terminé.</p>
+        </div>
+        <ul class="path-steps">
+          <li><strong>Préparer un DS ou un examen</strong><span>Révisions ciblées, exercices corrigés et points bloquants avant l'épreuve.</span></li>
+          <li><strong>Avancer sur un projet académique</strong><span>Conseils, revue de code et suivi, de la conception à la soutenance.</span></li>
+          <li><strong>Apprendre une technologie</strong><span>Un langage, un framework ou un outil, en quelques séances.</span></li>
+        </ul>
+        <div class="duo-cta"><a href="https://www.subul.uk" class="btn btn-primary" target="_blank" rel="noopener">Découvrir SUBUL Duo<svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><p class="duo-note">Premier produit de SUBUL, édité par DEV4CAUSTAZA SUARL en partenariat avec SMARTOVATE LTD.</p></div>
+      </article>
       <div class="paths-grid">
         <article class="path path-hire" data-reveal>
           <p class="path-tag"><span>Je recrute</span><span>SUBUL Jobs</span></p>
@@ -769,19 +783,6 @@
         <p class="junction-title">Les deux parcours se rejoignent.</p>
         <p class="junction-text">Les talents formés sur SUBUL Learn rencontrent, via SUBUL Jobs, les entreprises qui recrutent.</p>
       </div>
-      <article class="path path-learn path-duo" data-reveal>
-        <div class="duo-copy">
-          <p class="path-tag"><span>Je suis étudiant·e</span><span>SUBUL Duo · Tunisie &amp; Maroc</span></p>
-          <h3>Un ingénieur vérifié à tes côtés pour réussir tes études.</h3>
-          <p class="duo-text">Des ingénieurs en informatique vérifiés accompagnent les étudiants de Tunisie et du Maroc. Ton paiement reste protégé jusqu'à ce que l'accompagnement soit terminé.</p>
-        </div>
-        <ul class="path-steps">
-          <li><strong>DS et examens</strong><span>Révisions ciblées, exercices corrigés et points bloquants avant l'épreuve.</span></li>
-          <li><strong>Projets académiques</strong><span>Conseils, revue de code et suivi, de la conception à la soutenance.</span></li>
-          <li><strong>Formations courtes</strong><span>Une compétence précise, en quelques séances.</span></li>
-        </ul>
-        <div class="duo-cta"><a href="https://www.subul.uk" class="btn btn-primary" target="_blank" rel="noopener">Découvrir SUBUL Duo<svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-      </article>
     </div>
   </section>
 
