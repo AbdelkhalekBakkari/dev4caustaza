@@ -1,14 +1,17 @@
 # Dev4Caustaza
 
 Site vitrine de Dev4Caustaza (Tunisie) — Intelligence Artificielle, Cloud
-Computing et Cybersécurité, créateurs de **SUBUL**, la plateforme SaaS
-EdTech &amp; JobTech. En ligne sur **[dev4caustaza.com](https://dev4caustaza.com)**.
+Computing et Cybersécurité, créateurs de **SUBUL**, la plateforme qui
+accompagne les talents tech, des études à l'emploi (SUBUL Duo, SUBUL Learn,
+SUBUL Jobs). En ligne sur **[dev4caustaza.com](https://dev4caustaza.com)**.
 
 ![Page d'accueil de dev4caustaza.com](.github/readme/home-fr.png)
 
 > **English** — Company site for Dev4Caustaza (Tunisia), the team behind
-> SUBUL: hands-on AWS &amp; Azure labs that validate tech skills, and a hiring
-> path that connects that talent with companies. Plain HTML, CSS and
+> SUBUL, the platform supporting tech talent from studies to employment: SUBUL
+> Duo (verified engineers supporting computer science students), hands-on AWS
+> &amp; Azure labs that validate tech skills, and a hiring path that connects
+> that talent with companies. Plain HTML, CSS and
 > JavaScript with no build step, self-hosted fonts and no cookies, deployed
 > to GitHub Pages on every push to `main`. English pages live in `en/`.
 
