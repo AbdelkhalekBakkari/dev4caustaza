@@ -10,14 +10,14 @@
 -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dev4Caustaza — Creators of SUBUL, the platform supporting tech talent from studies to employment</title>
-<meta name="description" content="Dev4Caustaza is a Tunisian product startup building SUBUL. Its first product, SUBUL Duo, connects computer science students with verified engineers and master's graduates. SUBUL Learn and SUBUL Jobs train tech talent and connect them to hiring companies.">
+<title>Dev4Caustaza — Creators of SUBUL Duo</title>
+<meta name="description" content="Dev4Caustaza is a Tunisian product startup creating SUBUL Duo: verified engineers and master's graduates in computer science supporting computer science students in Tunisia and Morocco.">
 <link rel="canonical" href="https://dev4caustaza.com/en/">
 <link rel="alternate" hreflang="fr" href="https://dev4caustaza.com/">
 <link rel="alternate" hreflang="en" href="https://dev4caustaza.com/en/">
 <link rel="alternate" hreflang="x-default" href="https://dev4caustaza.com/">
-<meta property="og:title" content="Dev4Caustaza — Creators of SUBUL">
-<meta property="og:description" content="Tunisian product startup, creator of SUBUL. First product: SUBUL Duo, connecting computer science students with verified engineers.">
+<meta property="og:title" content="Dev4Caustaza — Creators of SUBUL Duo">
+<meta property="og:description" content="Tunisian product startup, creator of SUBUL Duo: verified engineers by the side of computer science students in Tunisia and Morocco.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://dev4caustaza.com/en/">
 <meta property="og:locale" content="en_US">
@@ -27,8 +27,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:site_name" content="Dev4Caustaza">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Dev4Caustaza — Creators of SUBUL">
-<meta name="twitter:description" content="Tunisian product startup, creator of SUBUL. First product: SUBUL Duo, connecting computer science students with verified engineers.">
+<meta name="twitter:title" content="Dev4Caustaza — Creators of SUBUL Duo">
+<meta name="twitter:description" content="Tunisian product startup, creator of SUBUL Duo: verified engineers by the side of computer science students in Tunisia and Morocco.">
 <meta name="twitter:image" content="https://dev4caustaza.com/en/og-image.png">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <script type="application/ld+json">
@@ -45,7 +45,7 @@
     "addressLocality": "La Marsa, Tunis",
     "addressCountry": "TN"
   },
-  "sameAs": ["https://sujets.subul.uk", "https://www.subul.uk"]
+  "sameAs": ["https://www.subul.uk"]
 }
 </script>
 <link rel="preload" href="../fonts/geist-latin-gyByhwUx.woff2" as="font" type="font/woff2" crossorigin>
@@ -116,8 +116,8 @@
     color:var(--purple-dk);
   }
   .eyebrow::before{ content:""; width:16px; height:1.5px; background:var(--purple-dk); border-radius:2px; }
-  .sec-head.on-dark .eyebrow, .xp-inner .eyebrow{ color:var(--indigo-soft); }
-  .sec-head.on-dark .eyebrow::before, .xp-inner .eyebrow::before{ background:var(--indigo-soft); }
+  .sec-head.on-dark .eyebrow{ color:var(--indigo-soft); }
+  .sec-head.on-dark .eyebrow::before{ background:var(--indigo-soft); }
 
   /* ---------------- REVEAL ---------------- */
   [data-reveal]{ opacity:0; transform:translateY(12px); transition:opacity .45s cubic-bezier(.2,.7,.2,1), transform .45s cubic-bezier(.2,.7,.2,1); }
@@ -129,7 +129,6 @@
   .why-grid > [data-reveal]:nth-child(2){ transition-delay:.06s; }
   .why-grid > [data-reveal]:nth-child(3){ transition-delay:.12s; }
   .why-grid > [data-reveal]:nth-child(4){ transition-delay:.18s; }
-  .paths-grid > [data-reveal]:nth-child(2){ transition-delay:.08s; }
 
   /* ---------------- NAV ---------------- */
   header{
@@ -217,11 +216,6 @@
   .btn-block{ width:100%; justify-content:space-between; }
   .btn-arrow{ flex:none; transition:transform .24s cubic-bezier(.2,.7,.2,1); }
   .btn:hover .btn-arrow{ transform:translateX(4px); }
-  .btn-swap .swap{ display:grid; overflow:hidden; }
-  .btn-swap .swap > span{ grid-area:1 / 1; transition:transform .24s cubic-bezier(.2,.7,.2,1); }
-  .btn-swap .swap > span + span{ transform:translateY(115%); }
-  .btn-swap:hover .swap > span:first-child{ transform:translateY(-115%); }
-  .btn-swap:hover .swap > span + span{ transform:none; }
   .text-link{
     display:inline-flex; align-items:baseline; gap:8px;
     color:var(--paper); font-size:15px; font-weight:500; text-decoration:none;
@@ -259,7 +253,7 @@
     .hero-choice .btn{ justify-content:space-between; }
   }
   /* the thread: lab → talent → validated skill → employer */
-  .thread{ position:relative; list-style:none; margin:56px 0 0; padding:0; display:grid; grid-template-columns:repeat(4,1fr); }
+  .thread{ position:relative; list-style:none; margin:56px 0 0; padding:0; display:grid; grid-template-columns:repeat(3,1fr); }
   .thread::before{
     content:""; position:absolute; left:5px; right:0; top:27px; height:1.5px;
     background:linear-gradient(90deg, var(--indigo-soft), rgba(185,174,245,.2));
@@ -463,22 +457,15 @@
   }
   .tech-tools li{ display:flex; align-items:center; gap:10px; }
   .tech-tools li::before{ content:""; flex:none; width:4px; height:4px; border-radius:50%; background:var(--indigo-soft); }
-  .tech-foot{
-    display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px 24px; margin:28px 0 0;
-    font-family:var(--mono); font-size:12.5px; color:var(--ink-soft);
-  }
-  .tech-foot a{ color:var(--paper); text-underline-offset:3px; }
 
   /* ---------------- SUBUL: TWO PATHS ---------------- */
   .paths{ padding:128px 0; background:var(--paper); }
   .paths-head{ max-width:760px; margin:0 0 56px; }
   .paths-head h2{ margin:16px 0; font-family:var(--serif); font-weight:400; font-size:clamp(34px,4.2vw,52px); line-height:1.05; letter-spacing:-.01em; }
   .paths-head p{ margin:0; max-width:62ch; font-size:17px; color:var(--body); }
-  .paths-grid{ display:grid; grid-template-columns:1fr 1fr; gap:24px; }
-  @media (max-width:860px){ .paths-grid{ grid-template-columns:1fr; } }
+
   .path{ display:flex; flex-direction:column; padding:40px; border-radius:12px; transition:transform .24s cubic-bezier(.2,.7,.2,1), box-shadow .24s cubic-bezier(.2,.7,.2,1); }
   @media (hover:hover){ .path:hover{ transform:translateY(-3px); box-shadow:0 28px 56px -32px rgba(14,13,18,.45); } }
-  .path-hire{ background:var(--bg); color:var(--paper); }
   .path-learn{ background:var(--card); color:var(--title); border:1px solid var(--line); }
   .path-tag{
     display:flex; justify-content:space-between; align-items:baseline; gap:16px;
@@ -486,12 +473,10 @@
     font-family:var(--mono); font-size:12px; font-weight:500; letter-spacing:.1em; text-transform:uppercase;
   }
   .path-tag span + span{ letter-spacing:.06em; text-transform:none; }
-  .path-hire .path-tag span + span{ color:var(--ink-soft); }
   .path-learn .path-tag{ border-color:var(--line); color:var(--purple-dk); }
   .path-learn .path-tag span + span{ color:var(--label); }
   .path h3{ margin:0 0 32px; font-family:var(--serif); font-weight:400; font-size:clamp(28px,2.6vw,36px); line-height:1.1; letter-spacing:-.005em; }
   .path-steps{ position:relative; list-style:none; margin:0 0 40px; padding:0; --thread:var(--purple-dk); --node-bg:var(--card); }
-  .path-hire .path-steps{ --thread:var(--indigo-soft); --node-bg:var(--bg); }
   .path-steps::before{
     content:""; position:absolute; left:5px; top:20px; bottom:28px; width:1.5px; background:var(--thread);
     transform:scaleY(0); transform-origin:top; transition:transform .6s cubic-bezier(.2,.7,.2,1) .2s;
@@ -505,13 +490,12 @@
   .path.in .path-steps::before{ transform:none; }
   .path-steps strong{ font-size:16px; font-weight:600; }
   .path-steps span{ font-size:14.5px; }
-  .path-hire .path-steps span{ color:var(--ink-soft); }
   .path-learn .path-steps span{ color:var(--body); }
   .path .btn{ margin-top:auto; align-self:flex-start; }
   @media (max-width:560px){ .path{ padding:28px 22px; } }
 
-  /* SUBUL Duo: first product, full-width card above the two paths */
-  .path-duo{ margin:0 0 24px; display:grid; grid-template-columns:1.1fr 1fr; grid-template-areas:"copy steps" "cta steps"; gap:0 64px; align-items:start; }
+  /* SUBUL Duo: full-width card */
+  .path-duo{ margin:0; display:grid; grid-template-columns:1.1fr 1fr; grid-template-areas:"copy steps" "cta steps"; gap:0 64px; align-items:start; }
   .duo-copy{ grid-area:copy; }
   .path-duo .path-steps{ grid-area:steps; margin:0; }
   .duo-cta{ grid-area:cta; margin-top:8px; }
@@ -523,51 +507,8 @@
   }
 
   /* where the two paths meet */
-  .paths-junction{ position:relative; padding-top:72px; text-align:center; }
-  .paths-junction p{ max-width:560px; margin-left:auto; margin-right:auto; }
-  .paths-junction::before{
-    content:""; position:absolute; top:0; height:44px; left:calc(25% - 6px); right:calc(25% - 6px);
-    border:1.5px solid var(--purple-dk); border-top:0; border-radius:0 0 18px 18px;
-    clip-path:inset(0 50% 0 50%); transition:clip-path .7s cubic-bezier(.2,.7,.2,1) .15s;
-  }
-  .paths-junction::after{
-    content:""; position:absolute; top:44px; left:50%; width:12px; height:12px; margin:-6px 0 0 -6px;
-    border-radius:50%; background:var(--purple-dk); box-shadow:0 0 0 5px var(--paper);
-  }
-  .paths-junction.in::before{ clip-path:inset(0 0 0 0); }
-  .junction-title{ margin:0 0 8px; font-family:var(--serif); font-size:28px; line-height:1.1; color:var(--title); }
-  .junction-text{ margin:0; font-size:16px; color:var(--body); }
-  @media (max-width:860px){
-    .paths-junction{ padding-top:56px; }
-    .paths-junction::before{ left:50%; right:auto; width:1.5px; margin-left:-.75px; height:32px; border:0; border-radius:0; background:var(--purple-dk); clip-path:none; }
-    .paths-junction::after{ top:38px; }
-  }
 
   /* ---------------- XP PROGRAM ---------------- */
-  .xp{ padding:128px 0; background:var(--purple-lt); }
-  .xp-inner{
-    background:var(--bg); border-radius:26px; padding:56px; color:#fff;
-    display:grid; grid-template-columns:1.2fr .8fr; gap:40px; align-items:center;
-    position:relative; overflow:hidden;
-  }
-  .xp-inner::before{
-    content:""; position:absolute; inset:0;
-    background:radial-gradient(520px 320px at 92% 8%, rgba(91,62,224,.35), transparent 60%);
-  }
-  @media (max-width:860px){ .xp-inner{ grid-template-columns:1fr; padding:38px 26px; } }
-  .xp-inner > *{ position:relative; z-index:1; }
-  .xp-inner h2{ font-family:var(--serif); font-size:clamp(30px,3.4vw,40px); font-weight:500; margin:16px 0 16px; letter-spacing:-.005em; line-height:1.2; }
-  .xp-inner p{ color:var(--ink-soft); font-size:15.5px; margin:0 0 26px; max-width:480px; }
-  .xp-domains{ display:flex; flex-wrap:wrap; gap:9px; }
-  .xp-domains span{
-    font-family:var(--mono); font-size:12px; font-weight:600; padding:8px 13px; border-radius:999px;
-    background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.16); color:var(--ink-soft);
-  }
-  .xp-card{
-    background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.16); border-radius:18px; padding:28px;
-  }
-  .xp-card .big{ font-size:34px; font-weight:800; letter-spacing:-.02em; margin:0 0 6px; }
-  .xp-card p{ margin:0 0 22px; font-size:13.5px; color:var(--ink-soft); }
 
   /* ---------------- WHY / VALUES ---------------- */
   .why{ padding:128px 0; background:var(--paper); }
@@ -611,8 +552,6 @@
   .contact-alt{ display:flex; flex-wrap:wrap; gap:10px 28px; margin:36px 0 0; font-size:14px; }
   .contact-alt a{ color:var(--ink-soft); text-decoration:none; border-bottom:1px solid rgba(246,244,239,.25); padding-bottom:1px; transition:color .24s, border-color .24s; }
   .contact-alt a:hover{ color:var(--paper); border-color:var(--paper); }
-  .contact-learner{ margin:20px 0 0; font-size:14px; color:var(--ink-faint); }
-  .contact-learner a{ color:var(--ink-soft); text-underline-offset:3px; }
 
   .lead-panel{ background:var(--card); color:var(--title); border-radius:12px; padding:40px; box-shadow:0 40px 80px -32px rgba(0,0,0,.6); }
   .lead-panel h3{ font-family:var(--serif); font-weight:400; font-size:32px; line-height:1.05; margin:0 0 8px; }
@@ -662,14 +601,13 @@
 
   @media (max-width:640px){
     .hero{ padding:88px 0 72px; }
-    .about, .team, .services, .paths, .xp, .why{ padding:76px 0; }
+    .about, .team, .services, .paths, .why{ padding:76px 0; }
     .contact{ padding:76px 0 88px; }
   }
 
   @media (prefers-reduced-motion:reduce){
     *, *::before, *::after{ transition:none !important; scroll-behavior:auto !important; animation:none !important; }
     .thread::before, .thread li::before, .path-steps::before, .path-steps li::before, .next-steps::before{ transform:none !important; }
-    .paths-junction::before{ clip-path:none !important; }
   }
 </style>
 </head>
@@ -682,7 +620,7 @@
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
     </button>
     <ul class="nav-links" id="navLinks">
-      <li><a href="#subul">SUBUL</a></li>
+      <li><a href="#subul">SUBUL Duo</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#team">Team</a></li>
       <li><a href="#tech">Technology</a></li>
@@ -698,18 +636,17 @@
   <section class="hero">
     <div class="container hero-grid">
       <div class="hero-copy" data-reveal>
-        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>SUBUL Jobs · For tech teams</p>
-        <h1>Hire engineers whose skills are <em>proven</em>, not claimed.</h1>
-        <p class="lead">SUBUL Learn trains AI, Cloud and Cybersecurity talent on 150 hands-on AWS and Azure labs and validates their skills in practice. SUBUL Jobs then connects you with the profiles that match your stack.</p>
+        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>SUBUL Duo · Tunisia &amp; Morocco</p>
+        <h1>A <em>verified</em> engineer by your side to succeed in your studies.</h1>
+        <p class="lead">SUBUL Duo connects computer science students in Tunisia and Morocco with verified engineers and master's graduates in computer science, to prepare for a test or exam, move an academic project forward or learn a technology.</p>
         <div class="hero-actions">
-          <div class="hero-choice"><span class="hero-choice-label">I'm hiring</span><a href="#contact" class="btn btn-light btn-swap"><span class="swap"><span>Get verified profiles</span><span aria-hidden="true">Reply within 48h</span></span><svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-          <div class="hero-choice"><span class="hero-choice-label">I want to learn</span><a href="lab.html" class="btn btn-outline">Book a free lab<svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+          <div class="hero-choice"><span class="hero-choice-label">I'm a student</span><a href="https://www.subul.uk" class="btn btn-light" target="_blank" rel="noopener">Discover SUBUL Duo<svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+          <div class="hero-choice"><span class="hero-choice-label">A question?</span><a href="#contact" class="btn btn-outline">Talk to the team<svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
         </div>
-        <ol class="thread" aria-label="From lab to hire">
-          <li><span class="thread-stage">Labs</span><strong>150</strong>hands-on AWS &amp; Azure labs</li>
-          <li><span class="thread-stage">Talent</span><strong>320</strong>SUBUL users</li>
-          <li><span class="thread-stage">Validation</span><strong>457</strong>labs completed</li>
-          <li><span class="thread-stage">Companies</span><strong>14</strong>companies engaged</li>
+        <ol class="thread" aria-label="How SUBUL Duo works">
+          <li><span class="thread-stage">Need</span><strong>01</strong>A test, an exam, an academic project or a technology</li>
+          <li><span class="thread-stage">Match</span><strong>02</strong>With a verified engineer or master's graduate</li>
+          <li><span class="thread-stage">Payment</span><strong>03</strong>Protected until the support is complete</li>
         </ol>
       </div>
       <div class="hero-visual" data-reveal aria-hidden="true">
@@ -717,72 +654,44 @@
           <div class="profile-head">
             <span class="profile-avatar"></span>
             <div>
-              <p class="profile-kicker">Anonymized profile</p>
-              <p class="profile-role">DevOps Engineer</p>
+              <p class="profile-kicker">Example profile</p>
+              <p class="profile-role">Software Engineer</p>
             </div>
             <span class="profile-status"><span class="dot"></span>Verified</span>
           </div>
           <ul class="profile-checks">
-            <li><span class="profile-check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="profile-skill">Kubernetes</span><span class="profile-meta">Helm · k3s · ArgoCD</span></li>
-            <li><span class="profile-check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="profile-skill">Terraform</span><span class="profile-meta">Infrastructure as Code</span></li>
-            <li><span class="profile-check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="profile-skill">CI/CD</span><span class="profile-meta">Pipelines</span></li>
-            <li><span class="profile-check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="profile-skill">Prometheus · Grafana</span><span class="profile-meta">Observability</span></li>
-            <li><span class="profile-check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="profile-skill">Ansible</span><span class="profile-meta">Configuration</span></li>
+            <li><span class="profile-check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="profile-skill">Tests and exams</span><span class="profile-meta">Algorithms · SQL</span></li>
+            <li><span class="profile-check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="profile-skill">Academic projects</span><span class="profile-meta">Java · React</span></li>
+            <li><span class="profile-check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="profile-skill">Technologies</span><span class="profile-meta">Docker · Git</span></li>
           </ul>
-          <div class="profile-foot"><span>Skills validated in lab</span><span class="profile-tally">5/5</span></div>
+          <div class="profile-foot"><span>Payment protected until the support is complete</span></div>
         </div>
         <p class="hero-caption">Illustration · example profile</p>
       </div>
     </div>
   </section>
 
-  <!-- ============ SUBUL: TWO PATHS ============ -->
+  <!-- ============ SUBUL DUO ============ -->
   <section class="paths" id="subul">
     <div class="container">
       <div class="paths-head" data-reveal>
-        <span class="eyebrow">One platform, three paths</span>
-        <h2>Dev4Caustaza builds SUBUL. Choose your path.</h2>
-        <p>SUBUL Duo, our first product, connects computer science students with verified engineers and master's graduates. SUBUL Learn trains tech talent hands-on, on real labs. SUBUL Jobs connects companies with that talent, based on skills validated in lab.</p>
+        <span class="eyebrow">SUBUL Duo</span>
+        <h2>Dev4Caustaza builds SUBUL Duo.</h2>
+        <p>SUBUL Duo connects computer science students in Tunisia and Morocco with verified engineers and master's graduates in computer science.</p>
       </div>
       <article class="path path-learn path-duo" data-reveal>
         <div class="duo-copy">
           <p class="path-tag"><span>I'm a computer science student</span><span>SUBUL Duo · Tunisia &amp; Morocco</span></p>
           <h3>Verified engineers and master's graduates by your side.</h3>
-          <p class="duo-text">SUBUL Duo connects computer science students in Tunisia and Morocco with verified engineers and master's graduates in computer science. Your payment stays protected until the support is complete.</p>
+          <p class="duo-text">Your payment stays protected until the support is complete.</p>
         </div>
         <ul class="path-steps">
           <li><strong>Prepare for a test or exam</strong><span>Targeted revision, worked exercises and sticking points before the exam.</span></li>
           <li><strong>Move an academic project forward</strong><span>Advice, code review and follow-up, from design to final presentation.</span></li>
           <li><strong>Learn a technology</strong><span>A language, a framework or a tool, in a few sessions.</span></li>
         </ul>
-        <div class="duo-cta"><a href="https://www.subul.uk" class="btn btn-primary" target="_blank" rel="noopener">Discover SUBUL Duo<svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><p class="duo-note">SUBUL's first product, published by DEV4CAUSTAZA SUARL in partnership with SMARTOVATE LTD.</p></div>
+        <div class="duo-cta"><a href="https://www.subul.uk" class="btn btn-primary" target="_blank" rel="noopener">Discover SUBUL Duo<svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><p class="duo-note">Published by DEV4CAUSTAZA SUARL in partnership with SMARTOVATE LTD.</p></div>
       </article>
-      <div class="paths-grid">
-        <article class="path path-hire" data-reveal>
-          <p class="path-tag"><span>I'm hiring</span><span>SUBUL Jobs</span></p>
-          <h3>Hire profiles proven in practice, not just on a CV.</h3>
-          <ol class="path-steps">
-            <li><strong>Describe the role</strong><span>Role, seniority, stack and timeline.</span></li>
-            <li><strong>A call within 48h</strong><span>To refine the need with the team.</span></li>
-            <li><strong>Meet the profiles</strong><span>Selected on their skills and availability.</span></li>
-          </ol>
-          <a href="#contact" class="btn btn-light">Describe a role<svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        </article>
-        <article class="path path-learn" data-reveal>
-          <p class="path-tag"><span>I want to learn</span><span>SUBUL Learn · SUBUL XP</span></p>
-          <h3>Learn by building, on real labs.</h3>
-          <ol class="path-steps">
-            <li><strong>Book a free lab</strong><span>No commitment, reply within 48h.</span></li>
-            <li><strong>Progress lab by lab</strong><span>Guided paths by domain and level, skill badges.</span></li>
-            <li><strong>Join SUBUL Jobs</strong><span>Matching with tech companies that are hiring.</span></li>
-          </ol>
-          <a href="lab.html" class="btn btn-primary">Book a free lab<svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        </article>
-      </div>
-      <div class="paths-junction" data-reveal>
-        <p class="junction-title">The two paths meet.</p>
-        <p class="junction-text">Talent trained on SUBUL Learn meets the companies that are hiring, through SUBUL Jobs.</p>
-      </div>
     </div>
   </section>
 
@@ -795,19 +704,19 @@
           <div class="about-stat"><h3>RNE</h3><p>Registered under n°&nbsp;1770556A · La Marsa, Tunis</p></div>
         </div>
         <div class="about-stat-row">
-          <div class="about-stat"><h3>03</h3><p>SUBUL Learn tracks&nbsp;: AI, Cloud, Cybersecurity</p></div>
-          <div class="about-stat"><h3>03</h3><p>SUBUL products&nbsp;: Duo, Learn, Jobs</p></div>
+          <div class="about-stat"><h3>02</h3><p>Countries&nbsp;: Tunisia and Morocco</p></div>
+          <div class="about-stat"><h3>01</h3><p>Product&nbsp;: SUBUL Duo</p></div>
         </div>
       </div>
       <div class="about-copy" data-reveal>
         <span class="eyebrow">Who we are</span>
-        <h2>A product startup built for tech talent.</h2>
-        <p>Tech companies struggle to hire job-ready AI, Cloud and Cybersecurity profiles, while many young graduates lack hands-on practice. Dev4Caustaza was founded to close that gap with a product platform, not with services.</p>
-        <p><strong>SUBUL</strong> is Dev4Caustaza's platform supporting tech talent from studies to employment. Its first product, SUBUL Duo, connects computer science students with verified engineers and master's graduates. SUBUL Learn (hands-on labs) and SUBUL Jobs (skills-based hiring) complete the platform.</p>
+        <h2>A product startup built for computer science students.</h2>
+        <p>Dev4Caustaza is a Tunisian product startup, founded in 2022 in La Marsa. It designs and builds SUBUL Duo with its own engineering team, rather than selling services.</p>
+        <p><strong>SUBUL Duo</strong> connects computer science students in Tunisia and Morocco with verified engineers and master's graduates in computer science, to prepare for a test or exam, move an academic project forward or learn a technology. It is published by DEV4CAUSTAZA SUARL in partnership with SMARTOVATE LTD.</p>
         <ul class="about-list">
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3D2AA8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>A team of AI, DevOps and software engineers dedicated to one platform: SUBUL</li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3D2AA8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>A proprietary SaaS platform (SUBUL) to grow the Tunisian tech ecosystem</li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3D2AA8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Hands-on labs and a tech residency (SUBUL XP) to learn by building</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3D2AA8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>A team of AI, DevOps and software engineers dedicated to one product: SUBUL Duo</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3D2AA8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Verified engineers and master's graduates in computer science</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3D2AA8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Payment protected until the support is complete</li>
         </ul>
       </div>
     </div>
@@ -818,7 +727,7 @@
     <div class="container">
       <div class="sec-head" data-reveal>
         <span class="eyebrow">The team</span>
-        <h2>The people building SUBUL.</h2>
+        <h2>The people building SUBUL Duo.</h2>
         <p>A small technical team, based in Tunisia.</p>
       </div>
       <div class="team-filters" role="group" aria-label="Filter the team by department" data-reveal>
@@ -864,96 +773,75 @@
     <div class="container">
       <div class="sec-head on-dark" data-reveal>
         <span class="eyebrow">Technology</span>
-        <h2>The technology behind SUBUL, and inside its labs.</h2>
-        <p>These aren't service offerings: they're the building blocks we use to build SUBUL, and the skills SUBUL teaches.</p>
+        <h2>The technology behind SUBUL Duo.</h2>
+        <p>These aren't service offerings: they're the building blocks we use to build SUBUL Duo.</p>
       </div>
       <div class="tech-grid">
         <div class="tech-col" data-reveal>
           <p class="tech-index">01</p>
           <h3>Artificial Intelligence</h3>
-          <p>Language models, AI agents and ML pipelines that run SUBUL, including SUBUL Jobs' skills-based matching.</p>
+          <p>Language models, AI agents and ML pipelines that serve the platform.</p>
           <ul class="tech-tools"><li>RAG</li><li>LLM Agents · LangGraph</li><li>MCP</li><li>Vision-Language Models</li><li>Vector DB</li></ul>
         </div>
         <div class="tech-col" data-reveal>
           <p class="tech-index">02</p>
           <h3>Cloud &amp; DevOps</h3>
-          <p>SUBUL's infrastructure and the AWS and Azure lab environments: scalable architecture, containers, automation.</p>
+          <p>SUBUL Duo's infrastructure: scalable architecture, containers, automation.</p>
           <ul class="tech-tools"><li>Kubernetes · Helm · ArgoCD</li><li>Terraform · Ansible</li><li>Docker</li><li>CI/CD</li><li>Prometheus · Grafana</li></ul>
         </div>
         <div class="tech-col" data-reveal>
           <p class="tech-index">03</p>
           <h3>Data Engineering</h3>
-          <p>The platform's data flows and the data labs: ingestion, transformation, orchestration, visualization.</p>
+          <p>The platform's data flows: ingestion, transformation, orchestration, visualization.</p>
           <ul class="tech-tools"><li>Apache Kafka</li><li>Apache Spark</li><li>dbt · Airflow</li><li>PostgreSQL</li><li>Apache Superset</li></ul>
         </div>
         <div class="tech-col" data-reveal>
           <p class="tech-index">04</p>
           <h3>Cybersecurity</h3>
-          <p>Platform and data security by design, plus labs in auditing, penetration testing and monitoring.</p>
+          <p>Platform and data security by design: identities, secrets, monitoring.</p>
           <ul class="tech-tools"><li>SIEM · Wazuh</li><li>MITRE ATT&amp;CK</li><li>Zero Trust</li><li>HashiCorp Vault</li><li>Keycloak · SSO</li></ul>
         </div>
       </div>
-      <p class="tech-foot"><span>150 hands-on labs · Amazon Web Services · Microsoft Azure</span><a href="https://sujets.subul.uk" target="_blank" rel="noopener">Full lab catalogue <span aria-hidden="true">→</span></a></p>
     </div>
   </section>
 
-  <!-- ============ SUBUL XP ============ -->
-  <section class="xp" id="xp">
-    <div class="container">
-      <div class="xp-inner grain" data-reveal>
-        <div>
-          <span class="eyebrow">SUBUL Learn in practice</span>
-          <h2>SUBUL XP — a tech residency, not a training center.</h2>
-          <p>Book your first hands-on lab for free: DevOps, AI &amp; Agents, Cybersecurity, Data, Full Stack or Cloud. You learn by building, guided by the Dev4Caustaza team.</p>
-          <div class="xp-domains">
-            <span>DevOps</span><span>AI &amp; Agents</span><span>Cybersecurity</span><span>Data Analysis</span><span>Full Stack</span><span>Cloud</span>
-          </div>
-        </div>
-        <div class="xp-card">
-          <p class="big">Free lab</p>
-          <p>No commitment · Response within 48h · Limited spots</p>
-          <a href="lab.html" class="btn btn-light" style="width:100%;justify-content:center;">Book my lab</a>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <!-- ============ WHY ============ -->
   <section class="why">
     <div class="container">
       <div class="sec-head" data-reveal>
-        <span class="eyebrow">Why SUBUL</span>
-        <h2>What makes SUBUL different.</h2>
+        <span class="eyebrow">Why SUBUL Duo</span>
+        <h2>What makes SUBUL Duo different.</h2>
       </div>
       <div class="why-grid">
         <div class="why-card" data-reveal>
           <div class="why-num">01</div>
           <div class="why-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D2AA8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 11-14h-7l1-6z"/></svg></div>
-          <h3>Skills proven, not claimed</h3>
-          <p>Every SUBUL Jobs profile is validated through real labs, not just a CV.</p>
+          <h3>Verified profiles</h3>
+          <p>Students are supported by verified engineers and master's graduates in computer science.</p>
         </div>
         <div class="why-card" data-reveal>
           <div class="why-num">02</div>
           <div class="why-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D2AA8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 8.7 8 11 4.6-2.3 8-6 8-11V5l-8-3z"/></svg></div>
-          <h3>Security by design</h3>
-          <p>Cybersecurity is built into SUBUL from the start, to protect learner and employer data.</p>
+          <h3>Protected payment</h3>
+          <p>The student's payment stays protected until the support is complete.</p>
         </div>
         <div class="why-card" data-reveal>
           <div class="why-num">03</div>
           <div class="why-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D2AA8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg></div>
-          <h3>AI applied, not a gadget</h3>
-          <p>We only add AI to SUBUL where it genuinely improves learning or hiring.</p>
+          <h3>Security by design</h3>
+          <p>Cybersecurity is built into SUBUL Duo from the start, to protect student and engineer data.</p>
         </div>
         <div class="why-card" data-reveal>
           <div class="why-num">04</div>
           <div class="why-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3D2AA8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
-          <h3>Impact on local talent</h3>
-          <p>SUBUL grows the Tunisian tech ecosystem by supporting talent from studies to employment.</p>
+          <h3>Tunisia and Morocco</h3>
+          <p>SUBUL Duo is built for computer science students in Tunisia and Morocco.</p>
         </div>
       </div>
       <div class="why-cta" data-reveal>
-        <a href="#contact" class="btn btn-primary">Describe a role<svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a href="lab.html" class="text-link text-link-ink">Book a free lab <span aria-hidden="true">→</span></a>
+        <a href="https://www.subul.uk" class="btn btn-primary" target="_blank" rel="noopener">Discover SUBUL Duo<svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#contact" class="text-link text-link-ink">Talk to the team <span aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>
@@ -962,36 +850,31 @@
   <section class="contact" id="contact">
     <div class="container contact-grid">
       <div class="contact-copy" data-reveal>
-        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>For companies</p>
-        <h2>Describe the role. We'll get back to you within 48h.</h2>
-        <p class="contact-intro">Two minutes to tell us who you're looking for, then a conversation with the team to target the profiles that match your stack.</p>
+        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Contact</p>
+        <h2>A question about SUBUL Duo? Write to us.</h2>
+        <p class="contact-intro">Student, engineer, institution or partner: tell us who you are and what you're looking for. The Dev4Caustaza team will get back to you.</p>
         <ol class="next-steps">
-          <li><strong>You describe the need</strong><span class="d">Role, seniority, stack and timeline.</span></li>
-          <li><strong>We get back to you within 48h</strong><span class="d">A short call to refine the role.</span></li>
-          <li><strong>You meet verified profiles</strong><span class="d">Talent whose skills have been validated in lab.</span></li>
+          <li><strong>You write to us</strong><span class="d">With this form, on WhatsApp or by email.</span></li>
+          <li><strong>The team gets back to you</strong><span class="d">At the address or number you give.</span></li>
         </ol>
         <p class="contact-alt">
           <a href="#" id="calLink" hidden>Book a call</a>
           <a href="#" id="waLink">WhatsApp</a>
           <a href="#" id="mailLink">contact@dev4caustaza.com</a>
         </p>
-        <p class="contact-learner">Looking for a tech role? <a href="lab.html">Book a free lab</a></p>
       </div>
 
       <div class="lead-panel" data-reveal>
         <form id="cf">
-          <h3>Your hiring need</h3>
-          <p class="lead-sub">A few questions so we can show you the right profiles.</p>
+          <h3>Your message</h3>
+          <p class="lead-sub">A few details so we can reply.</p>
           <div class="lead-grid">
             <div class="field"><label for="cfName">Name</label><input id="cfName" name="name" type="text" autocomplete="name" required></div>
-            <div class="field"><label for="cfEmail">Work email</label><input id="cfEmail" name="email" type="email" autocomplete="email" required></div>
-            <div class="field"><label for="cfCompany">Company</label><input id="cfCompany" name="company" type="text" autocomplete="organization" required></div>
-            <div class="field"><label for="cfRole">Profile you need</label><select id="cfRole" name="role" required><option value="" disabled selected>Choose…</option><option>AI &amp; Agents</option><option>Cloud &amp; DevOps</option><option>Cybersecurity</option><option>Data</option><option>Full Stack</option><option>Other</option></select></div>
-            <div class="field"><label for="cfLevel">Seniority <span class="opt">(optional)</span></label><select id="cfLevel" name="seniority"><option value="">Any</option><option>Junior</option><option>Mid-level</option><option>Senior</option></select></div>
-            <div class="field"><label for="cfWhen">Timeline <span class="opt">(optional)</span></label><select id="cfWhen" name="timeline"><option value="">Not set</option><option>As soon as possible</option><option>Within 1 month</option><option>1 to 3 months</option><option>Exploring</option></select></div>
-            <div class="field full"><label for="cfMsg">Context <span class="opt">(optional)</span></label><textarea id="cfMsg" name="message" rows="3" placeholder="Stack, number of roles, remote policy…"></textarea></div>
+            <div class="field"><label for="cfEmail">Email</label><input id="cfEmail" name="email" type="email" autocomplete="email" required></div>
+            <div class="field full"><label for="cfProfile">You are</label><select id="cfProfile" name="profile" required><option value="" disabled selected>Choose…</option><option>A student</option><option>An engineer or master's graduate</option><option>An institution</option><option>A partner</option><option>Other</option></select></div>
+            <div class="field full"><label for="cfMsg">Message</label><textarea id="cfMsg" name="message" rows="4" required></textarea></div>
           </div>
-          <button type="submit" class="btn btn-primary btn-block">Get profiles<svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <button type="submit" class="btn btn-primary btn-block">Send message<svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
           <p class="lead-hint" id="cfHint" aria-live="polite"></p>
           <p class="lead-privacy" id="cfPrivacy"></p>
         </form>
@@ -1012,18 +895,17 @@
     <div class="footer-inner">
       <a href="#top" class="brand" style="color:#fff;text-decoration:none;"><span class="brand-mark"><svg width="21" height="21" viewBox="0 0 1000 1000" fill="none"><g transform="translate(24,0)"><path d="M190 682.6V317.4H309.1Q368.4 317.4 412 341Q455.6 364.5 479.7 405.7Q503.7 446.8 503.7 499.8Q503.7 552.7 479.7 594.1Q455.6 635.5 412 659Q368.4 682.6 309.1 682.6ZM266 616.4H311.1Q346.8 616.4 372.8 601.9Q398.8 587.5 413.2 561.3Q427.7 535 427.7 499.8Q427.7 464 413.2 438Q398.8 412 372.8 397.8Q346.8 383.6 311.1 383.6H266Z" fill="#fff"/><path d="M645.3 682.6V604.2H483.6V540.4L640.4 317.4H721.3V540.4H777.7V604.2H721.3V682.6ZM539 567.9 524.8 540.4H645.3V376.2L664.4 382.1Z" fill="#fff"/></g></svg></span>Dev4Caustaza</a>
       <nav>
-        <a href="#subul">SUBUL</a>
+        <a href="#subul">SUBUL Duo</a>
         <a href="#about">About</a>
         <a href="#team">Team</a>
         <a href="#tech">Technology</a>
-        <a href="#xp">SUBUL XP</a>
-        <a href="https://www.subul.uk" target="_blank" rel="noopener">SUBUL Duo</a>
+        <a href="https://www.subul.uk" target="_blank" rel="noopener">www.subul.uk</a>
         <a href="#contact">Contact</a>
         <a href="../index.html">Version française</a>
       </nav>
     </div>
     <p class="footer-legal"><a href="privacy.html">Privacy policy</a><a href="terms.html">Legal notice &amp; terms</a><a href="privacy.html#cookies">Cookies</a></p>
-    <p class="footer-fine">© <span id="year"></span> DEV4CAUSTAZA — CREATORS OF SUBUL · FROM STUDIES TO TECH JOBS · TUNISIA</p>
+    <p class="footer-fine">© <span id="year"></span> DEV4CAUSTAZA — CREATORS OF SUBUL DUO · TUNISIA</p>
     <p class="footer-fine">Dev4Caustaza SUARL · RNE 1770556A · La Marsa, Tunis, Tunisia · Since 2022</p>
   </div>
 </footer>
@@ -1038,24 +920,21 @@ const LEAD_ENDPOINT = "";  // URL that receives requests as JSON (Formspree, Mak
 const CALENDAR_URL  = "";  // booking link (Cal.com, Calendly…). Empty = link hidden.
 
 const T = {
-  hintWhatsApp: "Sent via WhatsApp: your request will open ready to send.",
+  hintWhatsApp: "Sent via WhatsApp: your message will open ready to send.",
   hintEndpoint: "",
-  privacyWhatsApp: "Privacy: nothing is sent until you send the message in WhatsApp (a Meta service). Your details are only used to get back to you about this hire.",
-  privacyEndpoint: "Privacy: your details go to the Dev4Caustaza team and are only used to get back to you about this hire.",
+  privacyWhatsApp: "Privacy: nothing is sent until you send the message in WhatsApp (a Meta service). Your details are only used to reply to you.",
+  privacyEndpoint: "Privacy: your details go to the Dev4Caustaza team and are only used to reply to you.",
   privacyRights: "To access or delete them:",
   privacyLink: "Privacy policy",
   privacyHref: "privacy.html",
   sending: "Sending…",
   error: "Sending failed. Try again or email us at ",
-  doneSentTitle: "Request received.",
-  doneSentText: "Thanks. We'll get back to you within 48h at the address you gave.",
+  doneSentTitle: "Message received.",
+  doneSentText: "Thanks. The team will reply at the address you gave.",
   doneWhatsAppTitle: "One last step.",
-  doneWhatsAppText: "Your request is ready in WhatsApp: send the message to finish.",
+  doneWhatsAppText: "Your message is ready in WhatsApp: send it to finish.",
   doneWhatsAppLink: "WhatsApp didn't open? Open WhatsApp",
-  message: l => "Hello Dev4Caustaza! I'm " + l.name + " from " + l.company + ". We're looking for a " + l.role + " profile"
-    + (l.seniority ? ", " + l.seniority + " level" : "")
-    + (l.timeline ? ", timeline: " + l.timeline : "") + "."
-    + (l.message ? "\n\n" + l.message : "")
+  message: l => "Hello Dev4Caustaza! I'm " + l.name + " (" + l.profile + ").\n\n" + l.message
     + "\n\nEmail: " + l.email
 };
 
