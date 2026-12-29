@@ -19,6 +19,8 @@ ingénieurs et des diplômés de master en informatique, vérifiés
 - `confidentialite.html`, `conditions.html` — politique de confidentialité
   (avec la section cookies) et mentions légales
 - `en/` — versions anglaises (`index.html`, `privacy.html`, `terms.html`)
+- `blog/`, `en/blog/` — le blog SUBUL Duo, **généré** : ne pas modifier ces
+  fichiers à la main (voir « Blog » plus bas)
 - `fonts/` — polices Geist, Geist Mono et Instrument Serif hébergées sur le site
   (licence SIL OFL 1.1) : aucune page n'appelle de service tiers au chargement
 
@@ -42,3 +44,21 @@ Avant mise en ligne, personnaliser dans `index.html` et `en/index.html`
 Aucune dépendance ni étape de build : ouvrir les pages via un serveur local,
 par exemple `python3 -m http.server`, puis http://localhost:8000. Chaque push
 sur `main` publie le site via `.github/workflows/pages.yml`.
+
+## Blog
+
+Les articles s'écrivent dans `.github/blog/posts/`, en deux fichiers par
+article : `<date>-<sujet>.fr.html` et `<date>-<sujet>.en.html`. Chaque fichier
+commence par un en-tête (`slug`, `date`, `topic`, `title`, `description`),
+suivi du corps en HTML simple (`p`, `h2`, `h3`, `ul`, `li`, `strong`, `a`).
+Le format complet est décrit en tête de `.github/blog/build.py`.
+
+Après avoir ajouté ou modifié un article, lancer depuis la racine :
+
+```
+python3 .github/blog/build.py
+```
+
+Le script (Python 3, sans dépendance) régénère `blog/`, `en/blog/` et les
+entrées du blog dans `sitemap.xml`, puis s'arrête avec un message clair si un
+article est incomplet. Committer les sources et les pages générées ensemble.
