@@ -1,26 +1,24 @@
 # Dev4Caustaza
 
-Site vitrine de Dev4Caustaza (Tunisie) — Intelligence Artificielle, Cloud
-Computing et Cybersécurité, créateurs de **SUBUL**, la plateforme qui
-accompagne les talents tech, des études à l'emploi (SUBUL Duo, SUBUL Learn,
-SUBUL Jobs). En ligne sur **[dev4caustaza.com](https://dev4caustaza.com)**.
+Site vitrine de Dev4Caustaza (Tunisie), créateurs de **SUBUL Duo**, qui met en
+relation des étudiants en informatique de Tunisie et du Maroc avec des
+ingénieurs et des diplômés de master en informatique, vérifiés
+([www.subul.uk](https://www.subul.uk)). En ligne sur
+**[dev4caustaza.com](https://dev4caustaza.com)**.
 
 ![Page d'accueil de dev4caustaza.com](.github/readme/home-fr.png)
 
 > **English** — Company site for Dev4Caustaza (Tunisia), the team behind
-> SUBUL, the platform supporting tech talent from studies to employment: SUBUL
-> Duo (verified engineers supporting computer science students), hands-on AWS
-> &amp; Azure labs that validate tech skills, and a hiring path that connects
-> that talent with companies. Plain HTML, CSS and
+> SUBUL Duo, which connects computer science students in Tunisia and Morocco
+> with verified engineers and master's graduates. Plain HTML, CSS and
 > JavaScript with no build step, self-hosted fonts and no cookies, deployed
 > to GitHub Pages on every push to `main`. English pages live in `en/`.
 
-- `index.html` — page d'accueil : deux parcours (je recrute / je veux apprendre),
-  à propos, équipe, technologie, SUBUL XP, formulaire entreprises
-- `lab.html` — formulaire candidat·e de réservation d'un lab gratuit (SUBUL XP)
+- `index.html` — page d'accueil : SUBUL Duo, à propos, équipe, technologie,
+  formulaire de contact
 - `confidentialite.html`, `conditions.html` — politique de confidentialité
   (avec la section cookies) et mentions légales
-- `en/` — versions anglaises (`index.html`, `lab.html`, `privacy.html`, `terms.html`)
+- `en/` — versions anglaises (`index.html`, `privacy.html`, `terms.html`)
 - `fonts/` — polices Geist, Geist Mono et Instrument Serif hébergées sur le site
   (licence SIL OFL 1.1) : aucune page n'appelle de service tiers au chargement
 
@@ -34,16 +32,10 @@ Avant mise en ligne, personnaliser dans `index.html` et `en/index.html`
 (bloc `CONFIGURATION` en bas de chaque fichier) :
 
 - `WHATSAPP` et `EMAIL` — coordonnées de contact.
-- `LEAD_ENDPOINT` — URL qui reçoit les demandes entreprises en JSON
-  (Formspree, Make, webhook CRM…). Vide : la demande s'ouvre dans WhatsApp.
+- `LEAD_ENDPOINT` — URL qui reçoit les messages du formulaire en JSON
+  (Formspree, Make, webhook CRM…). Vide : le message s'ouvre dans WhatsApp.
 - `CALENDAR_URL` — lien de prise de rendez-vous (Cal.com, Calendly…).
   Vide : le lien est masqué.
-
-Et dans `lab.html` et `en/lab.html` :
-
-- `WHATSAPP` — numéro qui reçoit les demandes de lab.
-- `EMAIL` — adresse proposée aux candidat·es sans WhatsApp.
-- `ENDPOINT` — URL qui reçoit une copie JSON de chaque demande (facultatif).
 
 ## Développement
 
