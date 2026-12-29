@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Préparer un DS d&#x27;algorithmique en une semaine : la méthode jour par jour — Dev4Caustaza</title>
+<meta name="description" content="Une semaine avant un DS d&#x27;algorithmique, relire le cours ne suffit pas. Voici un plan en sept jours pour réviser activement, t&#x27;entraîner dans les conditions de l&#x27;épreuve et arriver serein.">
+<link rel="canonical" href="https://dev4caustaza.com/blog/preparer-ds-algorithmique-une-semaine.html">
+<link rel="alternate" hreflang="fr" href="https://dev4caustaza.com/blog/preparer-ds-algorithmique-une-semaine.html">
+<link rel="alternate" hreflang="en" href="https://dev4caustaza.com/en/blog/prepare-algorithms-test-one-week.html">
+<link rel="alternate" hreflang="x-default" href="https://dev4caustaza.com/blog/preparer-ds-algorithmique-une-semaine.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Préparer un DS d&#x27;algorithmique en une semaine : la méthode jour par jour — Dev4Caustaza">
+<meta property="og:description" content="Une semaine avant un DS d&#x27;algorithmique, relire le cours ne suffit pas. Voici un plan en sept jours pour réviser activement, t&#x27;entraîner dans les conditions de l&#x27;épreuve et arriver serein.">
+<meta property="og:url" content="https://dev4caustaza.com/blog/preparer-ds-algorithmique-une-semaine.html">
+<meta property="og:image" content="https://dev4caustaza.com/og-image.png">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Préparer un DS d&#x27;algorithmique en une semaine : la méthode jour par jour — Dev4Caustaza">
+<meta name="twitter:description" content="Une semaine avant un DS d&#x27;algorithmique, relire le cours ne suffit pas. Voici un plan en sept jours pour réviser activement, t&#x27;entraîner dans les conditions de l&#x27;épreuve et arriver serein.">
+<meta name="twitter:image" content="https://dev4caustaza.com/og-image.png">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="preload" href="../fonts/geist-latin-gyByhwUx.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Préparer un DS d'algorithmique en une semaine : la méthode jour par jour",
+  "description": "Une semaine avant un DS d'algorithmique, relire le cours ne suffit pas. Voici un plan en sept jours pour réviser activement, t'entraîner dans les conditions de l'épreuve et arriver serein.",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "inLanguage": "fr",
+  "mainEntityOfPage": "https://dev4caustaza.com/blog/preparer-ds-algorithmique-une-semaine.html",
+  "image": "https://dev4caustaza.com/og-image.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Dev4Caustaza",
+    "url": "https://dev4caustaza.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://dev4caustaza.com/favicon.svg"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Dev4Caustaza",
+    "url": "https://dev4caustaza.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://dev4caustaza.com/favicon.svg"
+    }
+  }
+}
+</script>
+<style>
+  :root{
+    --bg:#0E0D12; --paper:#F6F4EF; --card:#FFFFFF; --title:#0E0D12; --body:#4A463F; --label:#5E5A52;
+    --line:#DDD8CD; --purple-dk:#3D2AA8; --purple-lt:#EEECF8; --indigo-soft:#B9AEF5;
+    --sans:"Geist", system-ui, sans-serif; --serif:"Instrument Serif", Georgia, serif; --mono:"Geist Mono", ui-monospace, monospace;
+  }
+  *{ box-sizing:border-box; }
+  html{ -webkit-text-size-adjust:100%; }
+  body{ margin:0; background:var(--paper); color:var(--title); font-family:var(--sans); font-synthesis-weight:none; line-height:1.7; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--purple-dk); text-underline-offset:2px; }
+  a:focus-visible{ outline:2px solid currentColor; outline-offset:3px; border-radius:2px; }
+  header{ background:var(--bg); }
+  .bar{ max-width:760px; margin:0 auto; padding:16px 24px; display:flex; justify-content:space-between; align-items:center; gap:16px; }
+  .home{ display:inline-flex; align-items:center; gap:10px; color:#fff; text-decoration:none; font-weight:700; font-size:15px; }
+  .bar-right{ display:flex; align-items:center; gap:18px; }
+  .bar-link{ color:#fff; font-size:14px; text-decoration:none; opacity:.85; }
+  .bar-link:hover{ opacity:1; }
+  .lang{ font-family:var(--mono); font-size:11.5px; font-weight:600; letter-spacing:.05em; color:#fff; text-decoration:none; padding:6px 10px; border:1px solid rgba(255,255,255,.25); border-radius:4px; }
+  main{ max-width:760px; margin:0 auto; padding:64px 24px 88px; }
+  .eyebrow{ font-family:var(--mono); font-size:12px; font-weight:500; letter-spacing:.1em; text-transform:uppercase; color:var(--purple-dk); margin:0 0 16px; }
+  .eyebrow a{ color:inherit; text-decoration:none; }
+  h1{ font-family:var(--serif); font-weight:400; font-size:clamp(38px,6vw,58px); line-height:1.04; letter-spacing:-.01em; margin:0 0 18px; }
+  .meta{ margin:0 0 28px; font-family:var(--mono); font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--label); }
+  .lead{ font-size:19px; line-height:1.6; color:var(--title); margin:0 0 36px; padding-bottom:32px; border-bottom:1px solid var(--line); }
+  article h2{ margin:44px 0 12px; font-family:var(--serif); font-weight:400; font-size:32px; line-height:1.1; letter-spacing:-.005em; }
+  article h3{ margin:28px 0 8px; font-size:18px; font-weight:600; }
+  p, li{ font-size:17px; color:var(--body); }
+  p{ margin:0 0 16px; }
+  ul, ol{ margin:0 0 18px; padding-left:24px; }
+  li{ margin:0 0 8px; }
+  strong{ color:var(--title); font-weight:600; }
+  code{ font-family:var(--mono); font-size:.9em; background:var(--purple-lt); padding:1px 5px; border-radius:3px; }
+  .cta{ margin:56px 0 0; padding:32px; border-radius:12px; background:var(--bg); color:var(--paper); }
+  .cta h2{ margin:0 0 10px; font-family:var(--serif); font-weight:400; font-size:30px; line-height:1.1; color:var(--paper); }
+  .cta p{ color:#C9C5BC; font-size:16px; margin:0 0 22px; }
+  .btn{ display:inline-flex; align-items:center; gap:10px; padding:13px 20px; border-radius:6px; background:var(--paper); color:var(--title); font-weight:600; font-size:15px; text-decoration:none; }
+  .btn:hover{ background:#fff; }
+  .related{ margin:56px 0 0; }
+  .related h2{ margin:0 0 16px; font-family:var(--mono); font-size:12px; font-weight:500; letter-spacing:.1em; text-transform:uppercase; color:var(--label); }
+  .cards{ list-style:none; margin:0; padding:0; display:grid; gap:16px; }
+  .card{ margin:0; padding:24px; border-radius:12px; background:var(--card); border:1px solid var(--line); }
+  .card .meta{ margin:0 0 10px; }
+  .card h2, .card h3{ margin:0 0 8px; font-family:var(--serif); font-weight:400; font-size:28px; line-height:1.12; }
+  .card h3{ font-size:24px; }
+  .card h2 a, .card h3 a{ color:var(--title); text-decoration:none; }
+  .card h2 a:hover, .card h3 a:hover{ color:var(--purple-dk); }
+  .card p{ margin:0; font-size:16px; }
+  .index-lead{ font-size:18px; margin:0 0 40px; }
+  footer{ border-top:1px solid var(--line); }
+  .foot{ max-width:760px; margin:0 auto; padding:28px 24px 40px; display:flex; flex-wrap:wrap; gap:8px 24px; font-size:13.5px; color:var(--label); }
+  .foot a{ color:var(--body); }
+  @media (max-width:560px){ main{ padding:44px 20px 64px; } .cta{ padding:24px 20px; } .lead{ font-size:18px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="home" href="../index.html"><svg width="22" height="22" viewBox="0 0 1000 1000" fill="none" aria-hidden="true"><rect width="1000" height="1000" rx="220" fill="#3D2AA8"/><g transform="translate(24,0)"><path d="M190 682.6V317.4H309.1Q368.4 317.4 412 341Q455.6 364.5 479.7 405.7Q503.7 446.8 503.7 499.8Q503.7 552.7 479.7 594.1Q455.6 635.5 412 659Q368.4 682.6 309.1 682.6ZM266 616.4H311.1Q346.8 616.4 372.8 601.9Q398.8 587.5 413.2 561.3Q427.7 535 427.7 499.8Q427.7 464 413.2 438Q398.8 412 372.8 397.8Q346.8 383.6 311.1 383.6H266Z" fill="#fff"/><path d="M645.3 682.6V604.2H483.6V540.4L640.4 317.4H721.3V540.4H777.7V604.2H721.3V682.6ZM539 567.9 524.8 540.4H645.3V376.2L664.4 382.1Z" fill="#fff"/></g></svg><span aria-hidden="true">←</span> Dev4Caustaza</a>
+    <div class="bar-right">
+      <a class="bar-link" href="./">Blog</a>
+      <a class="lang" href="../en/blog/prepare-algorithms-test-one-week.html" hreflang="en">EN</a>
+    </div>
+  </div>
+</header>
+<main>
+<article>
+  <p class="eyebrow"><a href="./">Blog · SUBUL Duo</a></p>
+  <h1>Préparer un DS d&#x27;algorithmique en une semaine : la méthode jour par jour</h1>
+  <p class="meta">DS et examens · <time datetime="2026-12-29">29 décembre 2026</time> · 3 min de lecture</p>
+  <p class="lead">Une semaine avant un DS d&#x27;algorithmique, relire le cours ne suffit pas. Voici un plan en sept jours pour réviser activement, t&#x27;entraîner dans les conditions de l&#x27;épreuve et arriver serein.</p>
+<p>Le DS d'algorithmique a une particularité : on peut connaître son cours par cœur et rester bloqué devant une feuille blanche. Ce qui est évalué, c'est ta capacité à <strong>construire</strong> une solution, pas à la réciter. Tes révisions doivent donc ressembler à l'épreuve : écrire des algorithmes, à la main, en temps limité.</p>
+<p>Voici une méthode sur sept jours. Adapte-la à ton programme, mais garde le principe : chaque jour, tu écris.</p>
+
+<h2>Jour 1 : faire l'inventaire</h2>
+<p>Liste les chapitres au programme du DS et rassemble tes ressources : cours, TD corrigés, anciens sujets. Classe ensuite chaque chapitre dans l'une de ces trois colonnes : <strong>maîtrisé</strong>, <strong>à revoir</strong>, <strong>pas compris</strong>. Sois honnête : ce tableau va guider toute ta semaine.</p>
+
+<h2>Jours 2 et 3 : les bases qui reviennent partout</h2>
+<p>Boucles, tableaux, chaînes de caractères, tris simples, recherche séquentielle et dichotomique : ces notions servent dans presque tous les exercices. Pour chacune, refais un exercice de TD <strong>sans regarder la correction</strong>, puis compare ta solution.</p>
+<ul>
+  <li><strong>Fais la trace d'exécution</strong> sur un petit exemple : écris la valeur de chaque variable à chaque tour de boucle.</li>
+  <li><strong>Teste les cas limites</strong> : tableau vide, un seul élément, valeurs égales, élément absent.</li>
+  <li><strong>Estime la complexité</strong> : combien de tours de boucle dans le pire cas ? C'est une question qui tombe souvent.</li>
+</ul>
+
+<h2>Jour 4 : récursivité et structures de données</h2>
+<p>Selon ton programme : récursivité, piles, files, listes chaînées, arbres. Pour un algorithme récursif, commence toujours par le <strong>cas de base</strong>, puis vérifie que chaque appel se rapproche de ce cas. Pour les structures, dessine-les : une liste chaînée sur papier évite beaucoup d'erreurs de pointeurs.</p>
+
+<h2>Jour 5 : un sujet complet, chronométré</h2>
+<p>Prends un ancien sujet et mets-toi dans les conditions réelles : la durée exacte de l'épreuve, sans cours, sans téléphone. Ensuite, corrige-toi comme le ferait l'enseignant. Ce n'est pas la note qui compte, c'est de savoir où tu perds du temps et des points.</p>
+
+<h2>Jour 6 : retravailler les erreurs</h2>
+<p>Reprends uniquement ce qui a coincé la veille et les chapitres de la colonne « à revoir ». Note sur une fiche les erreurs qui reviennent : indice qui dépasse du tableau, condition d'arrêt oubliée, variable non initialisée, retour manquant. Cette fiche sera ta dernière révision.</p>
+
+<h2>Jour 7 : alléger</h2>
+<p>Relis ta fiche d'erreurs et refais deux ou trois exercices types. N'attaque pas de nouveau chapitre : la veille, l'objectif est de consolider. Et dors : un algorithme se construit mieux avec un esprit reposé.</p>
+
+<h2>Le jour du DS</h2>
+<ul>
+  <li><strong>Lis tout le sujet</strong> avant d'écrire quoi que ce soit, et repère les questions les plus rentables.</li>
+  <li><strong>Commence par ce que tu sais faire</strong> pour prendre confiance et sécuriser des points.</li>
+  <li><strong>Écris d'abord l'idée en une phrase</strong>, puis l'algorithme. Un correcteur valorise souvent une démarche claire, même incomplète.</li>
+  <li><strong>Garde dix minutes pour relire</strong> : cas limites, indices, initialisations.</li>
+</ul>
+
+<h2>Quand demander de l'aide</h2>
+<p>Si, à la fin du jour 1, un chapitre est dans la colonne « pas compris », n'attends pas le jour 6. C'est le bon moment pour une séance avec un ingénieur ou un diplômé de master vérifié sur <a href="https://www.subul.uk" target="_blank" rel="noopener">SUBUL Duo</a> : reprendre la notion depuis le début, refaire des exercices ensemble, puis t'entraîner seul avec la méthode ci-dessus.</p>
+  <aside class="cta" aria-labelledby="cta-title">
+    <h2 id="cta-title">Un ingénieur vérifié à tes côtés</h2>
+    <p>SUBUL Duo met en relation les étudiants en informatique de Tunisie et du Maroc avec des ingénieurs et des diplômés de master en informatique, vérifiés, pour préparer un DS ou un examen, avancer sur un projet académique ou apprendre une technologie. Ton paiement reste protégé jusqu'à ce que l'accompagnement soit terminé.</p>
+    <a class="btn" href="https://www.subul.uk" target="_blank" rel="noopener">Découvrir SUBUL Duo <span aria-hidden="true">→</span></a>
+  </aside>
+</article>
+  <section class="related" aria-labelledby="more">
+    <h2 id="more">À lire aussi</h2>
+    <ul class="cards">
+    <li class="card">
+      <p class="meta">SUBUL Duo · <time datetime="2026-12-29">29 décembre 2026</time> · 2 min de lecture</p>
+      <h3><a href="subul-duo-ingenieur-verifie-etudiants-informatique.html">SUBUL Duo : un ingénieur vérifié à tes côtés pendant tes études d&#x27;informatique</a></h3>
+      <p>Un DS qui approche, un projet qui bloque, une technologie à apprendre ? SUBUL Duo met en relation les étudiants en informatique de Tunisie et du Maroc avec des ingénieurs et des diplômés de master en informatique, vérifiés.</p>
+    </li>
+    <li class="card">
+      <p class="meta">Projets académiques · <time datetime="2026-12-29">29 décembre 2026</time> · 3 min de lecture</p>
+      <h3><a href="reussir-projet-academique-informatique.html">Projet académique en informatique : 6 étapes pour ne pas tout faire la dernière semaine</a></h3>
+      <p>PFA, mini-projet ou projet de module : la plupart des projets se jouent dans les premières semaines. Voici une méthode en six étapes pour cadrer, construire et présenter ton projet sereinement.</p>
+    </li>
+    </ul>
+    <p style="margin-top:18px"><a href="./">Tous les articles →</a></p>
+  </section>
+</main>
+<footer>
+  <div class="foot">
+    <span>© 2026 Dev4Caustaza SUARL</span>
+    <a href="../index.html">Dev4Caustaza</a>
+    <a href="./">Blog</a>
+    <a href="https://www.subul.uk" target="_blank" rel="noopener">www.subul.uk</a>
+    <a href="../confidentialite.html">Politique de confidentialité</a>
+    <a href="../conditions.html">Mentions légales &amp; conditions</a>
+  </div>
+</footer>
+</body>
+</html>

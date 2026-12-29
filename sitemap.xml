@@ -19,4 +19,76 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://dev4caustaza.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dev4caustaza.com/"/>
   </url>
+  <url>
+    <loc>https://dev4caustaza.com/blog/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dev4caustaza.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dev4caustaza.com/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev4caustaza.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://dev4caustaza.com/en/blog/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dev4caustaza.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dev4caustaza.com/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev4caustaza.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://dev4caustaza.com/blog/subul-duo-ingenieur-verifie-etudiants-informatique.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dev4caustaza.com/blog/subul-duo-ingenieur-verifie-etudiants-informatique.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dev4caustaza.com/en/blog/subul-duo-verified-engineer-computer-science-students.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev4caustaza.com/blog/subul-duo-ingenieur-verifie-etudiants-informatique.html"/>
+  </url>
+  <url>
+    <loc>https://dev4caustaza.com/en/blog/subul-duo-verified-engineer-computer-science-students.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dev4caustaza.com/blog/subul-duo-ingenieur-verifie-etudiants-informatique.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dev4caustaza.com/en/blog/subul-duo-verified-engineer-computer-science-students.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev4caustaza.com/blog/subul-duo-ingenieur-verifie-etudiants-informatique.html"/>
+  </url>
+  <url>
+    <loc>https://dev4caustaza.com/blog/reussir-projet-academique-informatique.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dev4caustaza.com/blog/reussir-projet-academique-informatique.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dev4caustaza.com/en/blog/succeed-computer-science-academic-project.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev4caustaza.com/blog/reussir-projet-academique-informatique.html"/>
+  </url>
+  <url>
+    <loc>https://dev4caustaza.com/en/blog/succeed-computer-science-academic-project.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dev4caustaza.com/blog/reussir-projet-academique-informatique.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dev4caustaza.com/en/blog/succeed-computer-science-academic-project.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev4caustaza.com/blog/reussir-projet-academique-informatique.html"/>
+  </url>
+  <url>
+    <loc>https://dev4caustaza.com/blog/preparer-ds-algorithmique-une-semaine.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dev4caustaza.com/blog/preparer-ds-algorithmique-une-semaine.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dev4caustaza.com/en/blog/prepare-algorithms-test-one-week.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev4caustaza.com/blog/preparer-ds-algorithmique-une-semaine.html"/>
+  </url>
+  <url>
+    <loc>https://dev4caustaza.com/en/blog/prepare-algorithms-test-one-week.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dev4caustaza.com/blog/preparer-ds-algorithmique-une-semaine.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dev4caustaza.com/en/blog/prepare-algorithms-test-one-week.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dev4caustaza.com/blog/preparer-ds-algorithmique-une-semaine.html"/>
+  </url>
 </urlset>
